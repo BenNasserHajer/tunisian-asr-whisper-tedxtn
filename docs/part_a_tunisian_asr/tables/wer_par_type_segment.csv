@@ -1,0 +1,4 @@
+type,WER_zero_shot,WER_ft_greedy,WER_ft_robuste
+FOR,102.4,60.5,39.0
+MIXED,92.2,65.3,48.2
+TUN,86.2,49.6,46.8

@@ -1,0 +1,4 @@
+split,FOR_pct,MIXED_pct,TUN_pct,CMI_proxy_moy,CMI_article
+train,5.4,46.4,48.2,11.13,20.66
+validation,2.9,69.9,27.2,16.62,24.37
+test,9.0,65.4,25.5,15.97,33.09
