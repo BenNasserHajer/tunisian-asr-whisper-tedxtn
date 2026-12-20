@@ -1,4 +1,0 @@
-split,talks,segments,heures,dur_moy_s,dur_med_s,mots,mots_par_seg,car_par_seg,mots_par_s,vocab,segments_article,segments_apres_filtre,segments_avec_audio
-train,97,15703,22.67,5.2,3.94,205752,13.1,68.81,2.54,30307,15626,15676,13596
-validation,5,731,1.13,5.58,4.87,11249,15.39,79.18,2.74,3448,731,731,546
-test,6,842,1.24,5.32,4.43,11833,14.05,73.66,2.63,3630,842,840,840

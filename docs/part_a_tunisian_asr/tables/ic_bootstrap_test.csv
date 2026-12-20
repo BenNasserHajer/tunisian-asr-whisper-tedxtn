@@ -1,4 +1,0 @@
-systeme,WER_norm,IC95_segments,IC95_talks,largeur_segments,largeur_talks
-zero-shot,91.8,"[90.8, 92.8]","[86.5, 97.6]",1.96,11.14
-fine-tuné greedy,62.47,"[56.0, 70.4]","[30.2, 121.2]",14.4,90.98
-fine-tuné robuste,47.46,"[44.8, 50.2]","[30.0, 71.9]",5.34,41.83

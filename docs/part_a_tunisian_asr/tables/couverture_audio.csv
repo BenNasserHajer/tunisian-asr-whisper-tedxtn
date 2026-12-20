@@ -1,9 +1,0 @@
-indicateur,valeur
-talks attendus,108
-WAV valides,98
-talks sans audio valide,12
-segments avec audio (total / après filtre),14982 / 17247
-train avec audio,13596
-validation avec audio,546
-test avec audio,840
-heures train avec audio,19.77

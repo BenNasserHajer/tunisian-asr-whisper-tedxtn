@@ -1,7 +1,0 @@
-talk_test,mots_ref,WER_zero_shot,WER_ft_greedy,WER_ft_robuste,subst_robuste,suppr_robuste,insert_robuste,segments_en_boucle_greedy
-TEDx_Ooreedo_Nizar,1362,103.3,238.0,114.0,1156,199,198,21
-La_Reconversion_Vers_La_Passion_Teyssir_Ksouri_TEDxBebDiwen,2127,97.4,66.0,62.0,1004,150,165,0
-The_invisible_war_of_leadership_Achref_Aouadi_TEDxDjerba,2276,89.0,48.0,46.7,878,99,87,0
-What_I_can_do_in_Tunisia_Rabii_Ben_Brahim_TEDxDjerba,2237,86.1,34.6,34.5,634,62,76,0
-Be_the_woman_you_always_wanted_to_be_Sarah_Arbi_TEDxJendoubaVille,1690,81.4,25.7,27.1,368,53,37,0
-Pink_Banana_Good_News_from_Tunisia_Raya_Ben_Guiza_at_TEDxCarthageWomen,2139,96.1,20.8,21.0,355,51,43,0

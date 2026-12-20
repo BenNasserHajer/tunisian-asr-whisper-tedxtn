@@ -1,0 +1,6 @@
+id,system,type,BLEU,BLEU_nopunct,chrF++,len_ratio,note
+S1,S1 whisper-small translate (zero-shot),E2E,5.96,7.45,24.83,1.2,
+S2,S2 whisper-small translate (fine-tuné),E2E,19.92,19.9,43.4,1.06,
+S3,S3 Pipeline zero-shot (Whisper ASR → NLLB),Pipeline,2.03,2.25,17.2,1.49,
+S4,S4 Pipeline (ASR adapté → NLLB),Pipeline,8.6,9.15,31.19,1.19,
+O1,O1 Oracle (transcription humaine → NLLB),Oracle,12.13,13.21,37.12,1.17,borne sup. de l'étape MT zero-shot

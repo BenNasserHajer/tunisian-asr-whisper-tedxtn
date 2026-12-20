@@ -1,3 +1,0 @@
-systeme,substitutions,suppressions,insertions,total,WER_pct,S_pct,D_pct,I_pct
-zero-shot,7091,3626,144,10861,91.8,59.9,30.6,1.2
-fine-tuné robuste,4395,614,606,5615,47.5,37.1,5.2,5.1

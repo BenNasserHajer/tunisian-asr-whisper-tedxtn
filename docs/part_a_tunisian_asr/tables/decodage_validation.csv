@@ -1,7 +1,0 @@
-configuration,WER_val,CER_val,MER_val
-"beams=4, no_repeat=4 + collapse (retenue)",37.61,16.73,36.51
-"beams=4, no_repeat=4",37.62,16.74,36.52
-"beams=1, no_repeat=0 + collapse",38.29,17.83,37.11
-"beams=1, no_repeat=4 + collapse",39.74,18.02,38.45
-"beams=1, no_repeat=4",39.76,18.03,38.46
-"beams=1, no_repeat=0 (greedy)",40.18,18.79,38.24
