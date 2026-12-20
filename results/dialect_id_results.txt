@@ -1,0 +1,4 @@
+modèle,accuracy,précision (macro),rappel (macro),F1 (macro),F1 macro par pli,accuracy (talk)
+Majoritaire,0.1264,0.0362,0.0815,0.0491,0.030 ± 0.016,0.129
+TF-IDF mots + LR,0.2173,0.1765,0.1748,0.175,0.151 ± 0.013,0.4355
+TF-IDF caractères + LR,0.2198,0.1831,0.1813,0.1816,0.155 ± 0.014,0.4355

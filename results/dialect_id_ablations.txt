@@ -1,0 +1,6 @@
+modèle,accuracy,précision (macro),rappel (macro),F1 (macro),F1 macro par pli,accuracy (talk),segments
+"mots, basic (référence)",0.2173,0.1765,0.1748,0.175,0.151 ± 0.013,0.4355,9974
+"mots, orthographe unifiée (ortho)",0.2155,0.1756,0.1738,0.1741,0.150 ± 0.013,0.4032,9974
+"mots, sans noms de lieux",0.2174,0.1765,0.1748,0.175,0.151 ± 0.012,0.4355,9968
+mots-outils seuls (300 mots les plus fréquents),0.2028,0.1803,0.1765,0.1763,0.159 ± 0.032,0.3065,7525
+"caractères, sans noms de lieux",0.217,0.1803,0.1783,0.1787,0.153 ± 0.014,0.4032,9968
