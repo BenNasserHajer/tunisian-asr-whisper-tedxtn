@@ -1,0 +1,22 @@
+# Environnement testé : Python 3.10+ ; GPU CUDA conseillé (Colab T4 suffisant pour whisper-small)
+torch>=2.1
+transformers>=4.46
+datasets>=2.20
+accelerate>=0.33
+huggingface_hub>=0.24
+soundfile>=0.12
+librosa>=0.10
+yt-dlp
+sacrebleu>=2.4
+rapidfuzz>=3.0
+sentencepiece
+pandas
+numpy
+matplotlib
+seaborn
+tqdm
+ipython
+jupyter
+# Optionnel : métrique COMET (notebook 02, USE_COMET=True)
+# unbabel-comet
+# Système : ffmpeg (conversion audio)  ->  apt-get install ffmpeg
