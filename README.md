@@ -1,33 +1,27 @@
 # Traitement automatique de la parole tunisienne — corpus TEDxTN
 
-Projet commun GenAI / NLP.
-Groupe : Hajer Ibn Nasser - Sahar Saidani - Sourour Ben Miled 
-Classe : IGL5
-
 Ce projet traite la parole en dialecte tunisien à partir du corpus **TEDxTN** (Bougares et al., 2025) :
 
 1. **ASR** : audio tunisien → transcription tunisienne (Whisper-small, zero-shot vs fine-tuné).
 2. **Speech-to-Text Translation** : audio tunisien → anglais (approche directe vs pipeline ASR → NLLB).
-3. **Extension 1 (optionnelle)** : normalisation orthographique du tunisien (règles).
-
-4. **Extension 2 (optionnelle)** : identification de variantes régionales approchées du tunisien à partir du texte (TF-IDF + régression logistique, validation croisée groupée par talk).
+3. **Text Normalization** : normalisation orthographique du tunisien (règles).
+4. **Dialect Identification** : identification de variantes régionales approchées du tunisien à partir du texte (TF-IDF + régression logistique, validation croisée groupée par talk).
 
 ## Organisation du dossier
 
 ```
 .
+├── docs/
 ├── README.md
 ├── requirements.txt
 ├── tedxtn_utils.py                  # fonctions communes aux 3 notebooks (chargement, métriques, analyse d'erreurs)
 ├── download_tedxtn_audio.py         # téléchargement de l'audio (108 talks) -> WAV 16 kHz mono
-├── 01_Tunisian_ASR.ipynb            # Partie A (obligatoire)
-├── 02_Speech_to_Text_Translation.ipynb   # Partie B (obligatoire)
-├── 03_Text_Normalization.ipynb      # Extension 1 (optionnelle)
-├── 04_Dialect_Identification.ipynb  # Extension 2 (optionnelle)
-└── results/                         # CSV de résultats (voir ci-dessous)
+├── 01_Tunisian_ASR.ipynb           
+├── 02_Speech_to_Text_Translation.ipynb   
+├── 03_Text_Normalization.ipynb      
+├── 04_Dialect_Identification.ipynb  
+└── results/                         # CSV de résultats 
 ```
-
-Les notebooks créent `tedxtn_project_data/` (audio, cache Hugging Face, checkpoints, sorties). Ce dossier n'est **pas** livré.
 
 ## Ordre d'exécution
 
@@ -65,8 +59,6 @@ python download_tedxtn_audio.py               # tout télécharger (reprend là 
 python download_tedxtn_audio.py --cookies-from-browser chrome   # si YouTube demande de se connecter
 ```
 
-Résultat : `tedxtn_project_data/audio/<audio_filename>.wav`, `tedxtn_project_data/youtube_urls.csv` et, en cas d'échec, `tedxtn_project_data/failed.csv` (corriger l'URL puis relancer). Les notebooks peuvent aussi appeler `U.ensure_audio`, qui télécharge l'audio manquant.
-
 ### Modèles
 - Modèles de base : `openai/whisper-small` et `facebook/nllb-200-distilled-600M` (téléchargés automatiquement depuis Hugging Face).
 - Modèles fine-tunés (poids non inclus) : à régénérer en exécutant les notebooks 01 (ASR) et 02 (traduction).
@@ -78,16 +70,8 @@ Résultat : `tedxtn_project_data/audio/<audio_filename>.wav`, `tedxtn_project_da
 2. Dans les notebooks, la cellule « Environnement d'exécution » copie ces fichiers depuis `/kaggle/input/...`. Adapter les chemins à votre compte.
 3. Pour le notebook 02 (pipeline) et le notebook 03 (évaluation extrinsèque), ajouter en entrée la sortie du notebook 01 (`asr_test_predictions.csv`, et le modèle ASR `best` pour 02).
 
-### Sur Colab ou en local
-1. Placer `tedxtn_utils.py` à côté des notebooks.
-2. Lancer `download_tedxtn_audio.py` (ou déposer les WAV dans `tedxtn_project_data/audio/`).
-3. **Ne pas exécuter** la cellule de copie `/kaggle/input/...` au début des notebooks.
-4. Exécuter 01, puis 02, puis 03.
 
 Paramètres utiles : `QUICK_MODE = True` (test de fumée en quelques minutes), `MODEL_NAME` (whisper-medium / large-v3), `RUN_AUGMENT_ABLATION` (notebook 01, désactivé), `USE_COMET` (notebook 02, désactivé).
-
-
-Durée indicative sur GPU T4 : environ 1 h 30 à 2 h pour le fine-tuning ASR (3 époques, whisper-small). Le notebook 02 prend environ 2 h sur la même configuration.
 
 
 ## Résultats principaux (test)
